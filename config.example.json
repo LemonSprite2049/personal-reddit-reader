@@ -1,0 +1,11 @@
+{
+  "subreddits": [
+    "redditdev",
+    "programming",
+    "webdev"
+  ],
+  "public_user_profiles": [],
+  "posts_per_subreddit": 25,
+  "delay_seconds_between_requests": 2,
+  "local_cache_retention_days": 7
+}
